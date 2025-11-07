@@ -6,6 +6,7 @@ import Services from '@/components/Services';
 import About from '@/components/About';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
+import Products from '@/components/Products';
 
 function App() {
   return (
@@ -30,6 +31,7 @@ function App() {
           <About />
           <Contact />
           <Footer />
+          <Products />
         </main>
       </div>
     </div>
